@@ -1,0 +1,6 @@
+{
+  "name": "Task Scheduler & Job Runner Platform",
+  "description": "Interactive job scheduling, cron management, live execution monitoring, log viewer, templates, and role-based operations platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
